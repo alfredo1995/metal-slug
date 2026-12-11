@@ -4,19 +4,21 @@
 TagManager:
   serializedVersion: 2
   tags:
-  - lf
-  - lt
-  - bala
-  - VEICULO
-  - pulo
-  - entrada
-  - tiro
-  - vilao
-  - bomba
-  - hero
-  - letal
-  - objs
-  - uicena
+  - Walkable
+  - Bullet
+  - Enemy
+  - Building
+  - Boat door trigger
+  - Terrain
+  - Boat
+  - Marco Boat
+  - Water Dead
+  - Roof
+  - Bridge
+  - Granate
+  - EnemyBomb
+  - RunningTarget
+  - Trigger
   layers:
   - Default
   - TransparentFX
@@ -26,14 +28,14 @@ TagManager:
   - UI
   - 
   - 
-  - hero
-  - cam
-  - bomba
-  - veiculo
-  - vilao
-  - hmorto
-  - areavilao
-  - 
+  - GoThroughEnemy
+  - Enemy
+  - Walkable
+  - Building
+  - Sky & Forest
+  - IgnoreRoof
+  - Collectible
+  - Player
   - 
   - 
   - 
@@ -51,12 +53,42 @@ TagManager:
   - 
   - 
   m_SortingLayers:
+  - name: Parallax
+    uniqueID: 4043820315
+    locked: 0
+  - name: Background (far)
+    uniqueID: 239733559
+    locked: 0
+  - name: Background (mid)
+    uniqueID: 3131056757
+    locked: 0
+  - name: Background (close)
+    uniqueID: 3493534317
+    locked: 0
+  - name: Boat
+    uniqueID: 1577918917
+    locked: 0
+  - name: Effect (far)
+    uniqueID: 304863773
+    locked: 0
+  - name: Enemy
+    uniqueID: 3553370755
+    locked: 0
+  - name: Collectible
+    uniqueID: 1776705675
+    locked: 0
+  - name: Effect (mid)
+    uniqueID: 1703492091
+    locked: 0
+  - name: Player
+    uniqueID: 1090199495
+    locked: 0
+  - name: Effect (close)
+    uniqueID: 223644325
+    locked: 0
+  - name: Foreground
+    uniqueID: 562574345
+    locked: 0
   - name: Default
     uniqueID: 0
-    locked: 0
-  - name: Game
-    uniqueID: 794188397
-    locked: 0
-  - name: BOSS
-    uniqueID: 1368477521
     locked: 0
