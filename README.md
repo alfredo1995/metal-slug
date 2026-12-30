@@ -8,7 +8,7 @@ A fan-made game development project inspired by the classic Metal Slug series, b
 
 ## Gameplay preview
 
-https://github.com/user-attachments/assets/7bc6451a-7b73-4681-b452-5d62977c17ff
+https://github.com/user-attachments/assets/ccda8d02-9369-4b14-9e1c-9a24c9b76c23
 
 ## Features
 
