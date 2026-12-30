@@ -53,9 +53,11 @@ Do not submit proprietary assets, leaked source code, credentials or content you
 
 ## License and third-party rights
 
-This is an unofficial fan project and is not affiliated with or endorsed by SNK. Metal Slug and its associated trademarks, characters, artwork, music and other original game assets belong to their respective rights holders.
+Copyright © 2026 Alfredo Gomes Pereira de Oliveira. All rights reserved for the original contributions he owns. See [LICENSE](LICENSE).
 
-The repository is publicly accessible. A formal open-source license for the original project code has not yet been established. Public access does not grant permission to redistribute or reuse copyrighted third-party materials. Any future open-source license must apply only to material the project contributors have the right to license.
+This is an unofficial fan project and is not affiliated with or endorsed by SNK. Metal Slug and its associated trademarks, characters, artwork, music and other original game assets belong to their respective rights holders. Third-party packages and assets retain their own licenses and permissions.
+
+Public availability of this repository does not grant permission to reuse, redistribute or commercialize original contributions or third-party copyrighted materials.
 
 ## Author
 
